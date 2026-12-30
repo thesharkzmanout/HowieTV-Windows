@@ -1,0 +1,46 @@
+# Settings, pairing data, credentials and diagnostics
+tv.json
+clients.json
+config.json
+settings.json
+*.local.json
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.env
+.env*
+secrets/
+.config/
+logs/
+*.pcap*
+*.har
+*.dmp
+
+# Generated files and local installs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+*.spec
+.venv/
+.build-venv/
+venv/
+runtime/
+build/
+dist/
+*.exe
+*.lnk
+*.zip
+*.tar.gz
+*.bundle
+*.patch
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
